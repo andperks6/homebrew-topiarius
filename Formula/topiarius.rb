@@ -1,28 +1,28 @@
 class Topiarius < Formula
   desc "Cross-platform clipboard trimmer. Paste once, run once."
   homepage "https://github.com/andperks6/topiarius"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andperks6/topiarius/releases/download/v0.2.0/topia-aarch64-macos"
-      sha256 "4b1493dc558441ce34ea0985e3e94a78e5b4ed2d0a4ed0bd7e85799630c77d03"
+      url "https://github.com/andperks6/topiarius/releases/download/v0.2.1/topia-aarch64-macos"
+      sha256 "f1bf380394437845e59108d1c57ec024a97c54624b723e1912935cfb637d0299"
     end
     on_intel do
-      url "https://github.com/andperks6/topiarius/releases/download/v0.2.0/topia-x86_64-macos"
-      sha256 "4004fc34b1489ea1f04e3ddbc46f64c3eeb0f70d5ad2be4764df864ab8152963"
+      url "https://github.com/andperks6/topiarius/releases/download/v0.2.1/topia-x86_64-macos"
+      sha256 "b58f1362e34710d437f77f4712b2eac607c425f323767865f3b726553ffabb8b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andperks6/topiarius/releases/download/v0.2.0/topia-aarch64-linux"
-      sha256 "ac276fdbb9095b28e0b45f6b51d8992f0b72348a255f7b91bc4bed92986aea87"
+      url "https://github.com/andperks6/topiarius/releases/download/v0.2.1/topia-aarch64-linux"
+      sha256 "9911fcf6f9ee987dc57986148f2613abad73bab8ca03fe256b615da8584b003a"
     end
     on_intel do
-      url "https://github.com/andperks6/topiarius/releases/download/v0.2.0/topia-x86_64-linux"
-      sha256 "4102b65146c9c7bdc755936708893f9b41eb742ce11fadb584d574cf3024cd0e"
+      url "https://github.com/andperks6/topiarius/releases/download/v0.2.1/topia-x86_64-linux"
+      sha256 "e2e6dec63381ee5ec326e4d8a45dbfa6b11dad94a9892a25969d0d3f72ce0396"
     end
   end
 
