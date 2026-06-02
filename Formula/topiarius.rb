@@ -30,6 +30,13 @@ class Topiarius < Formula
     bin.install Dir["topia-*"].first => "topia"
   end
 
+  service do
+    run [opt_bin/"topia", "daemon", "--normal"]
+    keep_alive true
+    log_path var/"log/topiarius.log"
+    error_log_path var/"log/topiarius.err.log"
+  end
+
   test do
     assert_equal "echo hi", shell_output("echo '$ echo hi' | #{bin}/topia transform --normal").chomp
   end
